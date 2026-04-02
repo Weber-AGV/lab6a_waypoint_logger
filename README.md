@@ -142,7 +142,7 @@ You should see four comma-separated numbers per line (x, y, orientation_z, orien
 
 | # | Deliverable | Points |
 |---|-------------|--------|
-| 1 | Screenshot of your `waypoint_logger.py` source code | 25 |
+| 1 | `waypoint_logger.py` source code | 25 |
 | 2 | Screenshot of the terminal showing the logger running and recording poses as you drive | 25 |
 | 3 | The `waypoints.csv` file submitted to Canvas | 25 |
 | 4 | Screenshot of `wc -l` and `head -5` output showing the CSV has several hundred rows of valid data | 25 |
